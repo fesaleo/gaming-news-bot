@@ -1,16 +1,6 @@
 {
   "cod": [
     {
-      "id": "ec167c8bd58b4a80233b5b3e292c44ec",
-      "title": "COD Warzone & Black Ops 7 Update 2.06 | 1.108 Released on September 25",
-      "url": "https://mp1st.com/title-updates-and-patches/cod-warzone-black-ops-7-update-2-06-1-108-released-september-25",
-      "description": "Having trouble viewing the text? You can always read the original article here: COD Warzone & Black Ops 7 Update 2.06 | 1.108 Released on September 25 Activision has pushed out a new Call of Duty update for the app on all platforms, and this is a minor patch that brings fixes to issues more than ...",
-      "published": "Fri, 25 Sep 2026 16:56:40 +0000",
-      "source": "MP1st",
-      "image": "https://mp1st.com/wp-content/uploads/2026/09/GTA-6-Vice_City_Collection-600x338.png",
-      "relevance_score": 4
-    },
-    {
       "id": "04b83ab7b276d0e588d5a612c2c1c0e3",
       "title": "Warzone devs confirm camos won\u2019t carry over after MW4 update",
       "url": "https://www.dexerto.com/call-of-duty/warzone-devs-confirm-camos-wont-carry-over-after-mw4-update-3412871/",
@@ -498,6 +488,16 @@
       "published": "Thu, 26 Nov 2026 15:23:59 GMT",
       "source": "Dexerto Latest Posts | Call Of Duty",
       "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/19/monitor-gigabyte.jpg?width=1080&quality=75&format=auto",
+      "relevance_score": 1
+    },
+    {
+      "id": "e560cd92aa6b86856ca70eb7d980cec5",
+      "title": "DMZ gets PvE mode in Modern Warfare 4 Season 1 Reloaded",
+      "url": "https://www.dexerto.com/call-of-duty/dmz-gets-pve-mode-in-modern-warfare-4-season-1-reloaded-3432997/",
+      "description": "Modern Warfare 4\u2019s DMZ mode will allow players to select whether they play in PvE or PvP lobbies as part of Season 1 Reloaded.",
+      "published": "Tue, 01 Dec 2026 17:27:15 GMT",
+      "source": "Dexerto Latest Posts | Call Of Duty",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/01/modern-warfare-4-dmz-pve-mode.jpg?width=1080&quality=75&format=auto",
       "relevance_score": 1
     }
   ],
