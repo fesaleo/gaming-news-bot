@@ -3,28 +3,28 @@
     "total_posted": 6,
     "total_failed": 10841,
     "total_found": 15957,
-    "last_run": "2027-01-01T07:52:57.206022",
-    "runs": 9719
+    "last_run": "2027-01-01T16:18:05.566074",
+    "runs": 9720
   },
   "gta6": {
     "total_posted": 797,
     "total_failed": 2,
     "total_found": 1561,
-    "last_run": "2027-01-01T07:53:06.986228",
-    "runs": 9719
+    "last_run": "2027-01-01T16:18:15.067702",
+    "runs": 9720
   },
   "bf6": {
     "total_posted": 68,
     "total_failed": 0,
     "total_found": 68,
-    "last_run": "2027-01-01T07:53:12.791369",
-    "runs": 9719
+    "last_run": "2027-01-01T16:18:21.523952",
+    "runs": 9720
   },
   "arc_raiders": {
     "total_posted": 593,
     "total_failed": 0,
     "total_found": 837,
-    "last_run": "2027-01-01T07:53:18.388690",
-    "runs": 9719
+    "last_run": "2027-01-01T16:18:27.017025",
+    "runs": 9720
   }
 }
